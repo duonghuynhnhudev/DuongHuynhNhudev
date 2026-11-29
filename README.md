@@ -14,7 +14,7 @@
       <img src="https://img.shields.io/badge/Email-duonghuynhnhu.work%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://github.com/duonghuynhnhudev">
-      <img src="https://img.shields.io/badge/GitHub-huynhnhu204-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-duonghuynhnhudev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
     <a href="https://www.linkedin.com/in/hu%E1%BB%B3nh-nh%C6%B0-d%C6%B0%C6%A1ng-%C4%91%C3%A0o-b76760437/">
       <img src="https://img.shields.io/badge/LinkedIn-Huynh%20Nhu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -107,7 +107,7 @@ Feel free to reach out for project inquiries, freelance opportunities, or techni
 
 - 📧 **Email**: [duonghuynhnhu.work@gmail.com](mailto:duonghuynhnhu.work@gmail.com)
 - 💬 **WhatsApp**: [Chat via WhatsApp](https://wa.me/qr/B2APEQG3IOGUE1)
-- 🐙 **GitHub**: [@huynhnhu204](https://github.com/duonghuynhnhudev)
+- 🐙 **GitHub**: [@duonghuynhnhudev](https://github.com/duonghuynhnhudev)
 - 💼 **LinkedIn**: [Huỳnh Như Dương Đào](https://www.linkedin.com/in/hu%E1%BB%B3nh-nh%C6%B0-d%C6%B0%C6%A1ng-%C4%91%C3%A0o-b76760437/)
 - 📍 **Location**: Thu Duc, Ho Chi Minh City, Vietnam
 
