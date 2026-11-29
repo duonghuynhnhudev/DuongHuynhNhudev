@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/duonghuynhnhudev/DuongHuynhNhudev/main/public/avatar.png?v=2" alt="Duong Dao Huynh Nhu" width="130" style="border-radius: 50%; box-shadow: 0 10px 25px rgba(0,0,0,0.15);" />
+  <img src="https://raw.githubusercontent.com/duonghuynhnhudev/DuongHuynhNhudev/main/public/avatar-round.png" alt="Duong Dao Huynh Nhu" width="130" style="border-radius: 50%; box-shadow: 0 10px 25px rgba(0,0,0,0.15);" />
 
   # 💫 Duong Dao Huynh Nhu (Heyzun)
   ### **Mobile & Web Developer**
